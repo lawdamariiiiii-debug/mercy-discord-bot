@@ -22,7 +22,7 @@
  * KV binding is required for that count to mean anything.
  */
 
-const OWNER = "caffieneee";
+const OWNER = "lawdamariiiiii-debug";
 
 // ===== Per-repo configuration ================================================
 // This worker intentionally monitors ONLY our bot repo — every other repo that
